@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AI APIs — 127 providers with no credit card</title>
+<meta name="description" content="Directory of 127 AI API providers offering free models, free tiers or free credits without a credit card.">
+<style>
+:root{
+  --bg:#070a10; --bg2:#0b1020; --panel:#0e1424; --panel2:#121a2e;
+  --line:#1e2a44; --line2:#2a3a5c;
+  --txt:#e8eefc; --mut:#8f9cba; --mut2:#6b7897;
+  --acc:#5eead4; --acc2:#38bdf8; --violet:#a78bfa; --amber:#fbbf24; --pink:#f472b6; --green:#4ade80;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(1100px 600px at 12% -10%, rgba(56,189,248,.16), transparent 60%),
+    radial-gradient(900px 520px at 88% 0%, rgba(167,139,250,.14), transparent 60%),
+    radial-gradient(700px 500px at 50% 110%, rgba(94,234,212,.08), transparent 60%),
+    var(--bg);
+  color:var(--txt);
+  font:15px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--acc2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1440px;margin:0 auto;padding:0 22px 70px}
+header.top{
+  position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);
+  background:linear-gradient(180deg,rgba(7,10,16,.92),rgba(7,10,16,.72));
+  border-bottom:1px solid var(--line);
+}
+.topin{max-width:1440px;margin:0 auto;padding:14px 22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.02em;font-size:17px}
+.logo{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:17px;
+  background:linear-gradient(135deg,#38bdf8,#a78bfa 55%,#5eead4);
+  box-shadow:0 6px 24px rgba(56,189,248,.35);
+}
+.badge{
+  font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  color:#04241f;background:linear-gradient(135deg,#5eead4,#4ade80);
+  padding:4px 9px;border-radius:999px;
+}
+.spacer{flex:1}
+.searchbox{position:relative;flex:1;min-width:240px;max-width:430px}
+.searchbox input{
+  width:100%;padding:11px 14px 11px 38px;border-radius:11px;border:1px solid var(--line2);
+  background:#0a1020;color:var(--txt);font-size:14px;outline:none;
+}
+.searchbox input:focus{border-color:var(--acc2);box-shadow:0 0 0 3px rgba(56,189,248,.15)}
+.searchbox svg{position:absolute;left:12px;top:12px;opacity:.55}
+
+.hero{padding:46px 0 26px}
+h1{
+  font-size:clamp(30px,4.6vw,52px);line-height:1.06;margin:0 0 14px;letter-spacing:-.035em;font-weight:850;
+  background:linear-gradient(100deg,#fff 10%,#a5f3fc 45%,#c4b5fd 80%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.sub{color:var(--mut);max-width:860px;font-size:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chip{
+  font-size:12px;color:#b9c6e4;border:1px solid var(--line2);background:rgba(18,26,46,.7);
+  padding:6px 11px;border-radius:999px;display:inline-flex;gap:6px;align-items:center
+}
+.chip b{color:#fff}
+
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:26px 0 8px}
+.kpi{
+  background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+  border-radius:var(--r);padding:16px 18px;position:relative;overflow:hidden
+}
+.kpi:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--c,var(--acc2))}
+.kpi .n{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.07em;margin-top:4px}
+
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:26px 0 14px}
+.seg{display:flex;background:#0a1020;border:1px solid var(--line);border-radius:11px;padding:4px;gap:3px;flex-wrap:wrap}
+.seg button{
+  border:0;background:transparent;color:var(--mut);padding:8px 13px;border-radius:8px;
+  cursor:pointer;font-size:13px;font-weight:600;font-family:inherit
+}
+.seg button.on{background:linear-gradient(135deg,rgba(56,189,248,.22),rgba(167,139,250,.22));color:#fff;box-shadow:inset 0 0 0 1px rgba(56,189,248,.35)}
+.seg button:hover:not(.on){color:#cfe0ff}
+select{
+  background:#0a1020;border:1px solid var(--line);color:var(--txt);padding:9px 12px;border-radius:10px;
+  font-size:13px;font-family:inherit;outline:none
+}
+.count{color:var(--mut2);font-size:13px;margin-left:auto}
+
+.card{
+  background:linear-gradient(180deg,rgba(18,26,46,.85),rgba(14,20,36,.85));
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden
+}
+.tablewrap{overflow:auto;max-height:calc(100vh - 210px)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;min-width:1080px}
+thead th{
+  position:sticky;top:0;z-index:5;text-align:left;padding:12px 14px;font-size:11px;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--mut);background:#0c1322;border-bottom:1px solid var(--line2);
+  cursor:pointer;white-space:nowrap;user-select:none
+}
+thead th:hover{color:#fff}
+tbody td{padding:11px 14px;border-bottom:1px solid rgba(30,42,68,.6);vertical-align:top}
+tbody tr:hover{background:rgba(56,189,248,.045)}
+.pname{font-weight:700;color:#fff;display:flex;gap:8px;align-items:center;white-space:nowrap}
+.dot{width:7px;height:7px;border-radius:50%;flex:none}
+.models{display:flex;gap:5px;flex-wrap:wrap;max-width:360px}
+.m{
+  font:600 11.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#bcc9e8;
+  background:#111b30;border:1px solid #223052;padding:4px 7px;border-radius:6px;white-space:nowrap
+}
+.ctx{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:#a5f3fc;white-space:nowrap}
+.out{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:#c4b5fd;white-space:nowrap}
+.lim{color:#c8d3ea;max-width:330px}
+.tag{font-size:10px;font-weight:800;letter-spacing:.06em;padding:3px 7px;border-radius:5px;text-transform:uppercase;white-space:nowrap}
+.t-unlimited{background:rgba(74,222,128,.14);color:#86efac;border:1px solid rgba(74,222,128,.3)}
+.t-tier{background:rgba(56,189,248,.14);color:#7dd3fc;border:1px solid rgba(56,189,248,.3)}
+.t-credits{background:rgba(251,191,36,.14);color:#fcd34d;border:1px solid rgba(251,191,36,.3)}
+.golink{font-size:12px;font-weight:600;white-space:nowrap}
+
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin:14px 2px 0;color:var(--mut2);font-size:12.5px}
+.legend span{display:flex;gap:7px;align-items:center}
+
+footer{margin-top:34px;color:var(--mut2);font-size:12.5px;line-height:1.7;border-top:1px solid var(--line);padding-top:20px}
+.note{background:rgba(251,191,36,.07);border:1px solid rgba(251,191,36,.25);border-radius:12px;padding:14px 16px;color:#e5d9b8;font-size:13px;margin:20px 0 0}
+.empty{padding:46px;text-align:center;color:var(--mut)}
+@media(max-width:700px){ .tablewrap{max-height:none} .count{width:100%;margin:0} }
+</style>
+</head>
+<body>
+<header class="top"><div class="topin">
+  <div class="brand"><div class="logo">⚡</div> Free AI APIs <span class="badge">127 providers</span></div>
+  <div class="spacer"></div>
+  <div class="searchbox">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search provider or model…" autocomplete="off">
+  </div>
+</div></header>
+
+<div class="wrap">
+  <section class="hero">
+    <h1>Free AI model APIs.<br>No credit card. 127 providers.</h1>
+    <p class="sub">A live directory of AI API providers that hand out working API keys for free — either genuinely unmetered models, permanent free tiers, or signup credits — all without asking for a card. Context windows, max output and free limits are listed per provider.</p>
+    <div class="chips">
+      <span class="chip">🔑 <b>No card</b> required</span>
+      <span class="chip">♾️ <b>7</b> unlimited / self-host</span>
+      <span class="chip">🎁 <b>61</b> free credits</span>
+      <span class="chip">🧠 <b>420</b> free models listed</span>
+      <span class="chip">🗓️ Updated <b>2026-12-14</b></span>
+    </div>
+  </section>
+
+  <div class="kpis">
+    <div class="kpi" style="--c:#38bdf8"><div class="n">127</div><div class="l">Providers</div></div>
+    <div class="kpi" style="--c:#4ade80"><div class="n">7</div><div class="l">Unlimited / self-hosted</div></div>
+    <div class="kpi" style="--c:#5eead4"><div class="n">49</div><div class="l">Permanent free tiers</div></div>
+    <div class="kpi" style="--c:#fbbf24"><div class="n">61</div><div class="l">Free signup credits</div></div>
+    <div class="kpi" style="--c:#a78bfa"><div class="n">420</div><div class="l">Models listed</div></div>
+  </div>
+
+  <div class="bar">
+    <div class="seg" id="seg">
+      <button data-k="all" class="on">All</button>
+      <button data-k="unlimited">Unlimited</button>
+      <button data-k="tier">Free tier</button>
+      <button data-k="credits">Credits</button>
+    </div>
+    <select id="ctx">
+      <option value="0">Any context</option>
+      <option value="32">≥ 32K context</option>
+      <option value="128">≥ 128K context</option>
+      <option value="256">≥ 256K context</option>
+      <option value="1000">≥ 1M context</option>
+    </select>
+    <select id="sort">
+      <option value="az">Sort: A → Z</option>
+      <option value="za">Sort: Z → A</option>
+      <option value="ctx">Sort: largest context</option>
+    </select>
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="card">
+    <div class="tablewrap">
+      <table id="t">
+        <thead><tr>
+          <th data-s="provider">Provider</th>
+          <th data-s="models">Top free models</th>
+          <th data-s="ctx">Context</th>
+          <th data-s="out">Max output</th>
+          <th data-s="lim">Free usage limits</th>
+          <th>Site</th>
+        </tr></thead>
+        <tbody id="tb"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="legend">
+    <span><i class="dot" style="background:#4ade80"></i> Unlimited / self-hosted</span>
+    <span><i class="dot" style="background:#38bdf8"></i> Permanent free tier</span>
+    <span><i class="dot" style="background:#fbbf24"></i> Free signup credits</span>
+  </div>
+
+  <div class="note">⚠️ Free tiers change without notice — always confirm limits on the provider's own pricing page before you build on one. Limits shown are the free/no-card allowance at the time of the last check. Providers marked “self-hosted” are unlimited only because the model runs on hardware you already own.</div>
+
+  <footer>
+    <b>127 providers</b> · 420 free models catalogued · compiled 2026-12-14 · no provider here requires a credit card to start.<br>
+    Columns: provider · top 5 free models · context window · max output · free usage limits · website.
+  </footer>
+</div>
+
+<script>
+const DATA = [{"provider":"01.AI (Yi)","models":["yi-large","yi-lightning","yi-vision"],"context":"200K","maxOutput":"4K","freeLimits":"free credits on signup · no card","url":"https://platform.01.ai","kind":"credits"},{"provider":"AI/ML API","models":["gpt-4o-mini","gemini-2.0-flash","deepseek-r1","llama-3.3-70b","qwen3-235b"],"context":"128K","maxOutput":"8K","freeLimits":"split rate limits on free models · 5 req/min · no card","url":"https://aimlapi.com","kind":"tier"},{"provider":"AI21 Labs","models":["jamba-1.5-large","jamba-1.5-mini","jamba-reasoning"],"context":"256K","maxOutput":"4K","freeLimits":"US$10 trial credits, no card","url":"https://www.ai21.com","kind":"credits"},{"provider":"AionLabs","models":["aion-rp-1.0-llama-3.1-8b","gemini-2.0-flash-exp (free)","deepseek-v3"],"context":"128K","maxOutput":"8K","freeLimits":"rate-limited free access, Discord key, no card","url":"https://aionlabs.ai","kind":"unlimited"},{"provider":"Aleph Alpha","models":["luminous-supreme","luminous-extended"],"context":"32K","maxOutput":"4K","freeLimits":"free trial credits · no card","url":"https://www.aleph-alpha.com","kind":"credits"},{"provider":"Alibaba Cloud Model Studio (Qwen)","models":["qwen3-max","qwen3-235b-a22b","qwen3-coder-plus","qwen3-30b-a3b","qwen-vl-plus"],"context":"256K","maxOutput":"32K","freeLimits":"1M free tokens per model (Singapore region) for 90 days; no card (alibabacloud.com/help/model-studio)","url":"https://www.alibabacloud.com/en/product/modelstudio","kind":"tier"},{"provider":"Alibaba DashScope (Qwen)","models":["qwen3-max","qwen3-235b","qwen-vl-max","qwen3-coder","qwen-omni"],"context":"1M","maxOutput":"32K","freeLimits":"1M free tokens per model (90 days) · no card","url":"https://www.alibabacloud.com/en/product/modelstudio","kind":"credits"},{"provider":"AMD Developer Cloud","models":["llama-4","qwen3"],"context":"128K","maxOutput":"8K","freeLimits":"free GPU credits · no card","url":"https://www.amd.com/en/developer/resources/cloud-access.html","kind":"credits"},{"provider":"Apify","models":["many actors (LLM scrapers)"],"context":"n/a","maxOutput":"n/a","freeLimits":"US$5 free credits/month, no card","url":"https://apify.com","kind":"credits"},{"provider":"ArliAI","models":["llama-3.3-70b","qwen3-32b","mistral-nemo","gemma-3-27b"],"context":"64K","maxOutput":"8K","freeLimits":"free tier","url":"https://50 req/day burst-limited, no card","kind":"https://www.arliai.com"},{"provider":"AssemblyAI","models":["universal-2","slam-1","speech-model"],"context":"n/a","maxOutput":"n/a","freeLimits":"US$50 free credit + 100 free hours, no card","url":"https://www.assemblyai.com","kind":"credits"},{"provider":"AWS Bedrock","models":["nova-micro","nova-lite","llama-4","claude-haiku-4.5","titan-text"],"context":"300K","maxOutput":"8K","freeLimits":"free-tier trial tokens for Nova + US$200 credits · no card","url":"https://aws.amazon.com/bedrock","kind":"credits"},{"provider":"Azure AI Foundry","models":["gpt-4.1-mini","phi-4","llama-4","mistral-small"],"context":"128K","maxOutput":"16K","freeLimits":"US$200 free credits · no card","url":"https://ai.azure.com","kind":"credits"},{"provider":"Baichuan","models":["baichuan4","baichuan3-turbo"],"context":"128K","maxOutput":"8K","freeLimits":"free trial tokens · no card","url":"https://platform.baichuan-ai.com","kind":"credits"},{"provider":"Baidu Qianfan (ERNIE)","models":["ernie-4.5","ernie-x1","ernie-speed","ernie-lite"],"context":"128K","maxOutput":"8K","freeLimits":"free quota tokens per model · no card","url":"https://cloud.baidu.com/product/wenxinworkshop","kind":"tier"},{"provider":"Baseten","models":["llama-4","deepseek","whisper"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"US$30 free credits · no card","url":"https://www.baseten.co","kind":"credits"},{"provider":"Brave Search API","models":["brave-web-search","brave-news"],"context":"n/a","maxOutput":"n/a","freeLimits":"2,000 queries/month free, no card","url":"https://brave.com/search/api","kind":"tier"},{"provider":"ByteDance Volcano Ark","models":["doubao-1.5-pro","doubao-seed","deepseek-v3","kimi-k2"],"context":"256K","maxOutput":"12K","freeLimits":"500K free tokens per model · no card","url":"https://www.volcengine.com/product/ark","kind":"credits"},{"provider":"Cartesia","models":["sonic-2","sonic-turbo"],"context":"n/a","maxOutput":"n/a","freeLimits":"20,000 chars/month free, no card","url":"https://cartesia.ai","kind":"tier"},{"provider":"Cerebras","models":["llama-4-scout","qwen3-235b","gpt-oss-120b","llama-3.3-70b","qwen3-32b"],"context":"131K","maxOutput":"8K","freeLimits":"30 req/min · 1M tokens/day · no card","url":"https://cloud.cerebras.ai","kind":"tier"},{"provider":"ChatAnywhere","models":["gpt-4.1-mini","gpt-4o-mini","deepseek-v3","gemini-2.0-flash"],"context":"128K","maxOutput":"8K","freeLimits":"200 req/day free GitHub key","url":"https://github.com/chatanywhere/GPT_API_free","kind":"tier"},{"provider":"Chutes","models":["deepseek-v3","qwen3-235b","llama-4","kimi-k2"],"context":"128K","maxOutput":"8K","freeLimits":"200 req/day free, no card","url":"https://chutes.ai","kind":"tier"},{"provider":"Cloudflare AI Gateway","models":["any provider passthrough (Workers AI, OpenAI, Anthropic, Groq)"],"context":"provider-defined","maxOutput":"provider-defined","freeLimits":"Gateway itself free: unlimited requests on free plan, caching + rate limiting included; no card (developers.cloudflare.com/ai-gateway)","url":"https://developers.cloudflare.com/ai-gateway/","kind":"unlimited"},{"provider":"Cloudflare Workers AI","models":["llama-4-scout","qwen3-30b","deepseek-r1-distill","whisper","bge-m3"],"context":"131K","maxOutput":"8K","freeLimits":"10,000 neurons/day free · no card","url":"https://developers.cloudflare.com/workers-ai","kind":"tier"},{"provider":"Cohere","models":["command-a-03-2025","command-r-plus","command-r7b","embed-v4","rerank-v3.5"],"context":"256K","maxOutput":"8K","freeLimits":"20 req/min · 1,000 req/month trial keys · no card","url":"https://dashboard.cohere.com","kind":"tier"},{"provider":"Databricks Free Edition","models":["llama-4","dbrx","qwen3","gpt-oss-120b"],"context":"128K","maxOutput":"8K","freeLimits":"free serverless model quota · no card","url":"https://www.databricks.com","kind":"tier"},{"provider":"Databricks Mosaic","models":["llama-4","dbrx","gpt-oss-120b"],"context":"128K","maxOutput":"8K","freeLimits":"free quota in Free Edition · no card","url":"https://www.databricks.com/product/machine-learning","kind":"tier"},{"provider":"Deepgram","models":["nova-3","nova-2","aura-2"],"context":"n/a","maxOutput":"n/a","freeLimits":"US$200 free credit, no card","url":"https://deepgram.com","kind":"credits"},{"provider":"DeepInfra","models":["llama-4","qwen3-235b","deepseek-v3.1","flux-1-schnell","whisper"],"context":"128K","maxOutput":"8K","freeLimits":"US$1.80 free credit · no card","url":"https://deepinfra.com","kind":"credits"},{"provider":"DeepSeek","models":["deepseek-v3.2","deepseek-chat","deepseek-reasoner"],"context":"128K","maxOutput":"8K","freeLimits":"free trial tokens on signup, no card","url":"https://platform.deepseek.com","kind":"credits"},{"provider":"Electron Hub","models":["gpt-4o-mini","claude-3.5-haiku","gemini-2.0-flash","deepseek-r1","llama-4"],"context":"128K","maxOutput":"8K","freeLimits":"free plan","url":"https://1,000 req/day, no card","kind":"https://electronhub.ai"},{"provider":"ElevenLabs","models":["eleven-v3","eleven-turbo","eleven-multilingual"],"context":"n/a","maxOutput":"n/a","freeLimits":"10,000 chars/month free TTS, no card","url":"https://elevenlabs.io","kind":"tier"},{"provider":"Exa","models":["exa-search","exa-answer","exa-deep-research"],"context":"n/a","maxOutput":"n/a","freeLimits":"US$10 free credits, no card","url":"https://exa.ai","kind":"credits"},{"provider":"fal.ai","models":["flux-schnell","llama-4","whisper"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"US$1 free credit · no card","url":"https://fal.ai","kind":"credits"},{"provider":"Featherless.ai","models":["qwen3","llama-4","mistral-small"],"context":"32K","maxOutput":"4K","freeLimits":"free plan 100 req/day, no card","url":"https://featherless.ai","kind":"tier"},{"provider":"Firecrawl","models":["firecrawl-scrape","firecrawl-search","firecrawl-extract"],"context":"n/a","maxOutput":"n/a","freeLimits":"500 free credits one-time, no card","url":"https://firecrawl.dev","kind":"credits"},{"provider":"Fireworks AI","models":["llama-4-maverick","deepseek-v3","qwen3-235b","kimi-k2","whisper-v3"],"context":"128K","maxOutput":"8K","freeLimits":"US$1 free credit · no card","url":"https://fireworks.ai","kind":"credits"},{"provider":"FriendliAI","models":["meta-llama/Llama-3.3-70B-Instruct","Qwen/Qwen3-235B-A22B","deepseek-ai/DeepSeek-R1"],"context":"128K","maxOutput":"8K","freeLimits":"$1 free credit + free dedicated endpoint trial; no card (friendli.ai)","url":"https://friendli.ai","kind":"credits"},{"provider":"GigaChat (Sber)","models":["gigachat-max","gigachat-pro","gigachat-lite"],"context":"32K","maxOutput":"4K","freeLimits":"free tier","url":"https://1M tokens · no card","kind":"https://developers.sber.ru/gigachat"},{"provider":"Gladia","models":["whisper-large-v3","glory"],"context":"n/a","maxOutput":"n/a","freeLimits":"10 hours/month free, no card","url":"https://www.gladia.io","kind":"tier"},{"provider":"glhf.chat","models":["deepseek-ai/DeepSeek-V3.1","meta-llama/Llama-3.3-70B-Instruct","Qwen/Qwen3-235B-A22B","moonshotai/Kimi-K2-Instruct"],"context":"128K","maxOutput":"8K","freeLimits":"Free tier for logged-in users: limited daily tokens (queue-based), no card (glhf.chat)","url":"https://glhf.chat","kind":"tier"},{"provider":"GMI Cloud","models":["llama-4","deepseek-v3","qwen3"],"context":"128K","maxOutput":"8K","freeLimits":"free trial credits · no card","url":"https://www.gmicloud.ai","kind":"credits"},{"provider":"Google AI Studio (Gemini API)","models":["gemini-2.5-flash","gemini-2.5-flash-lite","gemini-2.5-pro","gemini-2.0-flash"],"context":"1M","maxOutput":"65K","freeLimits":"Free tier: per-model RPM/RPD caps (e.g. Flash ~10 req/min, 250 req/day), 250K tok/min; no card (ai.google.dev/gemini-api/docs/rate-limits)","url":"https://aistudio.google.com","kind":"tier"},{"provider":"Google AI Studio (Gemini)","models":["gemini-2.5-flash","gemini-2.5-flash-lite","gemini-3-flash","gemma-3-27b","text-embedding-004"],"context":"1M","maxOutput":"65K","freeLimits":"10 req/min · 250 req/day (Flash) · no card","url":"https://aistudio.google.com","kind":"tier"},{"provider":"Google Colab","models":["gemma-3","llama-4"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"free T4 GPU hours/day · no card","url":"https://colab.research.google.com","kind":"tier"},{"provider":"Google Vertex AI","models":["gemini-2.5-flash","gemini-3-flash","gemma-3"],"context":"1M","maxOutput":"65K","freeLimits":"US$300 free credits (90 days) · no card","url":"https://cloud.google.com/vertex-ai","kind":"credits"},{"provider":"Grok (xAI)","models":["grok-4.1-fast","grok-4","grok-3-mini"],"context":"2M","maxOutput":"8K","freeLimits":"US$150/month free credits (data-sharing) · no card","url":"https://console.x.ai","kind":"credits"},{"provider":"Groq","models":["llama-4-scout-17b","llama-3.3-70b","qwen3-32b","gpt-oss-120b","kimi-k2"],"context":"128K","maxOutput":"8K","freeLimits":"30 req/min · up to 14,400 req/day per model · no card","url":"https://console.groq.com","kind":"tier"},{"provider":"Helicone AI Gateway","models":["any BYOK model"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"10K requests/month free gateway, BYOK","url":"https://www.helicone.ai","kind":"tier"},{"provider":"Huawei ModelArts","models":["pangu-5","deepseek","qwen3"],"context":"128K","maxOutput":"8K","freeLimits":"free trial resources · no card","url":"https://www.huaweicloud.com/product/modelarts.html","kind":"credits"},{"provider":"Hugging Face Inference","models":["llama-4","qwen3","deepseek-v3","gemma-3","whisper-large-v3"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"US$0.10/month inference credits (PRO $2) · no card","url":"https://huggingface.co","kind":"credits"},{"provider":"Hyperbolic","models":["deepseek-v3","qwen3-235b","llama-3.3-70b","kimi-k2"],"context":"128K","maxOutput":"8K","freeLimits":"US$1 free credit · no card","url":"https://hyperbolic.xyz","kind":"credits"},{"provider":"IBM watsonx.ai","models":["granite-4","llama-4","mistral-large"],"context":"128K","maxOutput":"8K","freeLimits":"free trial credits in Lite plan · no card","url":"https://www.ibm.com/products/watsonx-ai","kind":"credits"},{"provider":"iFlytek Spark","models":["spark-4.0","spark-max","spark-lite"],"context":"128K","maxOutput":"8K","freeLimits":"free tier tokens (Lite free) · no card","url":"https://xinghuo.xfyun.cn","kind":"tier"},{"provider":"Intel Tiber AI Cloud","models":["llama-3.1","qwen2.5","mistral"],"context":"32K","maxOutput":"4K","freeLimits":"free compute hours · no card","url":"https://console.cloud.intel.com","kind":"credits"},{"provider":"Jina AI","models":["jina-embeddings-v3","jina-reranker-v2","reader-lm"],"context":"8K","maxOutput":"n/a","freeLimits":"10M free tokens · no card","url":"https://jina.ai","kind":"credits"},{"provider":"Kaggle","models":["gemma-3","llama-4","qwen3"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"30 GPU-hours/week free · no card","url":"https://www.kaggle.com","kind":"tier"},{"provider":"Kaggle Notebooks","models":["any HF/open model you load (transformers, vLLM)"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"Free GPU (T4 x2 / P100) + TPU 30 hrs/week, 12 hr sessions; no card (kaggle.com/docs/efficient-gpu-usage)","url":"https://www.kaggle.com","kind":"tier"},{"provider":"KlicStudio","models":["gpt-4o-mini","gemini-2.0-flash","deepseek-v3"],"context":"128K","maxOutput":"8K","freeLimits":"free tier daily quota, no card","url":"https://klicstudio.com","kind":"tier"},{"provider":"Kluster.ai","models":["llama-4","deepseek-v3","qwen3"],"context":"128K","maxOutput":"8K","freeLimits":"free trial credits · no card","url":"https://www.kluster.ai","kind":"credits"},{"provider":"Krutrim (Ola)","models":["krutrim-2","krutrim-1"],"context":"32K","maxOutput":"4K","freeLimits":"free API tier · no card","url":"https://api.krutrim.com","kind":"tier"},{"provider":"Lamini","models":["llama-3.1-8b-instruct","llama-3.2-3b-instruct","mistral-7b-instruct"],"context":"128K","maxOutput":"4K","freeLimits":"Free trial tier for inference + fine-tuning; limits unpublished; no card (lamini.ai)","url":"https://lamini.ai","kind":"tier"},{"provider":"LiteLLM Cloud","models":["any BYOK model"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"free proxy for own keys, BYOK","url":"https://www.litellm.ai","kind":"tier"},{"provider":"llama.cpp Server","models":["any GGUF model"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"unlimited · self-hosted","url":"https://github.com/ggml-org/llama.cpp","kind":"unlimited"},{"provider":"LM Studio Local Server","models":["any GGUF model"],"context":"128K","maxOutput":"model-dependent","freeLimits":"unlimited · self-hosted","url":"https://lmstudio.ai","kind":"unlimited"},{"provider":"Martian","models":["router over OpenAI/Anthropic/open-weight models"],"context":"provider-defined","maxOutput":"provider-defined","freeLimits":"Free trial credits on signup; limits unpublished; no card (withmartian.com)","url":"https://withmartian.com","kind":"credits"},{"provider":"Meta Llama API","models":["llama-4-maverick","llama-4-scout","llama-3.3-70b"],"context":"1M","maxOutput":"8K","freeLimits":"free preview","url":"https://1,000 req/day · no card","kind":"https://llama.developer.meta.com"},{"provider":"MiniMax","models":["minimax-m2","abab6.5s","hailuo-02"],"context":"1M","maxOutput":"8K","freeLimits":"CN¥15 free credits · no card","url":"https://platform.minimaxi.com","kind":"credits"},{"provider":"Mistral AI","models":["mistral-large-3","magistral-medium","codestral","mistral-small-3.2","pixtral-large"],"context":"128K","maxOutput":"32K","freeLimits":"1 req/sec · 500K tok/min · 1B tok/month (Experiment plan) · no card","url":"https://console.mistral.ai","kind":"tier"},{"provider":"Mistral Codestral","models":["codestral-2508"],"context":"256K","maxOutput":"8K","freeLimits":"free experimental key · 30 req/min, no card","url":"https://codestral.mistral.ai","kind":"tier"},{"provider":"Modal","models":["any HF model","llama-4","qwen3"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"US$30/month free compute · no card","url":"https://modal.com","kind":"credits"},{"provider":"ModelScope (Alibaba)","models":["qwen3-235b","deepseek-v3","glm-4"],"context":"128K","maxOutput":"8K","freeLimits":"2,000 free API calls/day · no card","url":"https://modelscope.cn","kind":"tier"},{"provider":"Moonshot AI (Kimi)","models":["kimi-k2-0905-preview","kimi-k2-turbo-preview","moonshot-v1-128k"],"context":"256K","maxOutput":"8K","freeLimits":"Free trial credits + free 'kimi-k2' tier via platform.moonshot.ai; no card (platform.moonshot.ai)","url":"https://platform.moonshot.ai","kind":"credits"},{"provider":"Moonshot Kimi","models":["kimi-k2","kimi-k2-turbo","moonshot-v1-128k"],"context":"256K","maxOutput":"8K","freeLimits":"CN¥15 free credits on signup · no card","url":"https://platform.moonshot.ai","kind":"credits"},{"provider":"NagaAI","models":["gpt-4o","claude-3.5-sonnet","gemini-2.5-pro","deepseek-v3"],"context":"128K","maxOutput":"8K","freeLimits":"Discord key · 100 req/day free","url":"https://naga.ac","kind":"tier"},{"provider":"Naver Clova Studio","models":["hyperclova-x","hyperclova-seed"],"context":"128K","maxOutput":"4K","freeLimits":"free trial tokens · no card","url":"https://clova.ai","kind":"credits"},{"provider":"Nebius AI Studio","models":["deepseek-v3","qwen3-235b","llama-4-maverick","flux","whisper"],"context":"128K","maxOutput":"8K","freeLimits":"US$1 free credit · no card","url":"https://studio.nebius.com","kind":"credits"},{"provider":"Novita AI","models":["llama-4-maverick","deepseek-v3","qwen3-235b","kimi-k2","flux"],"context":"128K","maxOutput":"8K","freeLimits":"US$0.50 free credit + free model trials · no card","url":"https://novita.ai","kind":"credits"},{"provider":"Nscale","models":["meta-llama/Llama-3.3-70B-Instruct","deepseek-ai/DeepSeek-R1","Qwen/Qwen3-32B"],"context":"128K","maxOutput":"8K","freeLimits":"Free credits on signup, serverless inference; limits unpublished; no card (nscale.com)","url":"https://nscale.com","kind":"credits"},{"provider":"NVIDIA NIM","models":["llama-4","deepseek-r1","qwen3","nemotron-4"],"context":"128K","maxOutput":"8K","freeLimits":"1,000 free credits (≈5,000 requests) · no card","url":"https://build.nvidia.com","kind":"credits"},{"provider":"NVIDIA NIM (build.nvidia.com)","models":["meta/llama-3.3-70b-instruct","deepseek-ai/deepseek-r1","qwen/qwen3-235b-a22b","nvidia/nemotron-3-5-super","mistralai/mistral-small-3.1-24b-instruct"],"context":"128K","maxOutput":"32K","freeLimits":"Free developer API: 1,000 credits on signup (~1,000 requests), 40 req/min; no card (build.nvidia.com)","url":"https://build.nvidia.com","kind":"credits"},{"provider":"Ollama Cloud","models":["gpt-oss-120b","qwen3-coder-480b","deepseek-v3.1:671b","kimi-k2"],"context":"256K","maxOutput":"8K","freeLimits":"hourly/daily free quota on cloud models, no card","url":"https://ollama.com","kind":"tier"},{"provider":"Ollama Local","models":["llama-4","qwen3","deepseek-r1","gemma-3","mistral"],"context":"128K","maxOutput":"model-dependent","freeLimits":"unlimited · runs on your own hardware","url":"https://ollama.com","kind":"unlimited"},{"provider":"OpenRouter","models":["deepseek-v3.2:free","qwen3-235b-a22b:free","llama-4-maverick:free","gemma-3-27b:free","mistral-small-3.2:free"],"context":"up to 1M","maxOutput":"32K","freeLimits":"20 req/min · 50 req/day on :free models; 1,000/day after one-time $10","url":"https://openrouter.ai","kind":"tier"},{"provider":"Oracle OCI Generative AI","models":["llama-4","cohere-command-a","mistral"],"context":"128K","maxOutput":"4K","freeLimits":"US$300 free credits + always-free tier · no card","url":"https://www.oracle.com/artificial-intelligence/generative-ai","kind":"credits"},{"provider":"OVHcloud AI Endpoints","models":["llama-4","mistral-small-3.2","qwen3","whisper"],"context":"128K","maxOutput":"8K","freeLimits":"free tier","url":"https://12 req/min, no card","kind":"https://endpoints.ai.cloud.ovh.net"},{"provider":"Perplexity","models":["sonar","sonar-pro","sonar-reasoning"],"context":"200K","maxOutput":"8K","freeLimits":"US$5/month free credits (Pro subscribers) · no card","url":"https://docs.perplexity.ai","kind":"credits"},{"provider":"PlayHT","models":["play3.0-mini","playht2.0"],"context":"n/a","maxOutput":"n/a","freeLimits":"12,500 chars/month free, no card","url":"https://play.ht","kind":"tier"},{"provider":"Pollinations.AI","models":["openai","mistral","llama","deepseek-reasoning","qwen-coder"],"context":"128K","maxOutput":"8K","freeLimits":"unlimited with","url":"https://1 req/3s anonymous, no key required","kind":"https://pollinations.ai"},{"provider":"Portkey","models":["any BYOK model","1,600+ models"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"free gateway · 10K logs/month, BYOK","url":"https://portkey.ai","kind":"tier"},{"provider":"Portkey AI Gateway","models":["any provider passthrough (OpenAI, Anthropic, Groq, 250+)"],"context":"provider-defined","maxOutput":"provider-defined","freeLimits":"Free tier: 10,000 requests/month, 3 virtual keys, 30-day logs; no card (portkey.ai/pricing)","url":"https://portkey.ai","kind":"tier"},{"provider":"Predibase","models":["llama-3.1-8b","mistral-7b","qwen2.5-7b"],"context":"32K","maxOutput":"4K","freeLimits":"25 free credits/month · no card","url":"https://predibase.com","kind":"credits"},{"provider":"Puter.js","models":["gpt-5.1","claude-sonnet-4.5","gemini-2.5-flash","llama-4-maverick","deepseek-v3"],"context":"128K","maxOutput":"8K","freeLimits":"\"user pays\" model: unlimited calls, user covers own cost · no card","url":"https://developer.puter.com","kind":"unlimited"},{"provider":"Qualcomm AI Hub","models":["llama-3.2","qwen2"],"context":"8K","maxOutput":"2K","freeLimits":"free on-device compile & run · no card","url":"https://aihub.qualcomm.com","kind":"tier"},{"provider":"Replicate","models":["llama-4","flux-schnell","sdxl","whisper"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"limited free trial runs · no card","url":"https://replicate.com","kind":"credits"},{"provider":"Requesty","models":["gpt-4o-mini","claude-haiku","gemini-2.0-flash","deepseek-v3"],"context":"128K","maxOutput":"8K","freeLimits":"US$1 free credit monthly, no card","url":"https://requesty.ai","kind":"credits"},{"provider":"Resemble AI","models":["chatterbox","rapide"],"context":"n/a","maxOutput":"n/a","freeLimits":"free tier API minutes, no card","url":"https://www.resemble.ai","kind":"tier"},{"provider":"SambaNova Cloud","models":["llama-4-maverick","deepseek-v3.1","qwen3-235b","gpt-oss-120b","llama-3.3-70b"],"context":"128K","maxOutput":"8K","freeLimits":"20 req/min ·","url":"https://20 req/day free tier · no card","kind":"https://cloud.sambanova.ai"},{"provider":"SAP AI Core","models":["gpt-4o","gemini-2.5","claude-sonnet"],"context":"128K","maxOutput":"8K","freeLimits":"free tier service key · no card","url":"https://www.sap.com/products/artificial-intelligence.html","kind":"tier"},{"provider":"Sarvam AI","models":["sarvam-m","sarvam-1","transliterate"],"context":"32K","maxOutput":"4K","freeLimits":"free tier","url":"https://1,000 req/day · no card","kind":"https://www.sarvam.ai"},{"provider":"Scaleway Generative APIs","models":["llama-4","mistral-small","qwen3","gemma-3","whisper"],"context":"128K","maxOutput":"8K","freeLimits":"free tier tokens on first project · no card","url":"https://www.scaleway.com/en/generative-apis","kind":"tier"},{"provider":"Serper","models":["google-search","google-news"],"context":"n/a","maxOutput":"n/a","freeLimits":"2,500 free queries one-time, no card","url":"https://serper.dev","kind":"credits"},{"provider":"Shard AI","models":["gpt-4o","claude-3.5","gemini-2.0","llama-3.3"],"context":"128K","maxOutput":"8K","freeLimits":"free tier limited daily, Discord signup","url":"https://shardai.dev","kind":"tier"},{"provider":"SiliconFlow","models":["qwen3-8b (free)","deepseek-r1 (free)","glm-4-flash","llama-3.1-8b"],"context":"128K","maxOutput":"8K","freeLimits":"free models","url":"https://1,000 req/day · no card","kind":"https://siliconflow.cn"},{"provider":"Snowflake Cortex","models":["llama-4","mistral-large","claude-sonnet","arctic"],"context":"128K","maxOutput":"8K","freeLimits":"US$400 trial credits · no card","url":"https://www.snowflake.com","kind":"credits"},{"provider":"Speechmatics","models":["enhanced","standard"],"context":"n/a","maxOutput":"n/a","freeLimits":"8 hours/month free, no card","url":"https://www.speechmatics.com","kind":"tier"},{"provider":"Stability AI","models":["stable-diffusion-3.5","stable-image-ultra","stable-audio"],"context":"n/a","maxOutput":"n/a","freeLimits":"25 free credits/month, no card","url":"https://platform.stability.ai","kind":"credits"},{"provider":"StepFun","models":["step-3","step-2-mini","step-1v"],"context":"256K","maxOutput":"8K","freeLimits":"free trial tokens · no card","url":"https://platform.stepfun.com","kind":"credits"},{"provider":"Targon","models":["deepseek-v3","llama-4","qwen3"],"context":"128K","maxOutput":"8K","freeLimits":"free tier via subnet, no card","url":"https://targon.ai","kind":"tier"},{"provider":"Targon (Bittensor)","models":["deepseek-v3","qwen3-235b","llama-3.3-70b","hermes-4-405b"],"context":"128K","maxOutput":"8K","freeLimits":"Free OpenAI-compatible gateway with per-key quotas; limits unpublished; no card (targon.ai)","url":"https://targon.ai","kind":"tier"},{"provider":"Tavily","models":["tavily-search","tavily-extract","tavily-crawl"],"context":"n/a","maxOutput":"n/a","freeLimits":"1,000 free credits/month, no card","url":"https://tavily.com","kind":"tier"},{"provider":"Tencent Hunyuan","models":["hunyuan-pro","hunyuan-turbo","hunyuan-lite","hunyuan-vision"],"context":"256K","maxOutput":"8K","freeLimits":"1M free tokens for new users · no card","url":"https://cloud.tencent.com/product/hunyuan","kind":"credits"},{"provider":"Together AI","models":["llama-4-maverick","deepseek-v3","qwen3-235b","flux-schnell","whisper-large-v3"],"context":"128K","maxOutput":"8K","freeLimits":"US$1 free credit on signup · no card","url":"https://www.together.ai","kind":"credits"},{"provider":"Unify","models":["gpt-4o-mini","llama-4","qwen3","gemini-flash"],"context":"128K","maxOutput":"8K","freeLimits":"free tier credits monthly, no card","url":"https://unify.ai","kind":"credits"},{"provider":"Unify AI","models":["any provider + open models via router"],"context":"provider-defined","maxOutput":"provider-defined","freeLimits":"Free tier credits on signup; limits unpublished; no card (unify.ai)","url":"https://unify.ai","kind":"credits"},{"provider":"Upstage","models":["solar-pro-2","solar-mini","document-parse"],"context":"128K","maxOutput":"4K","freeLimits":"US$10 free credits · no card","url":"https://www.upstage.ai","kind":"credits"},{"provider":"Vercel AI Gateway","models":["openai/gpt-5-mini","anthropic/claude-haiku-4.5","google/gemini-2.5-flash","xai/grok-4-fast","deepseek/deepseek-v3.2"],"context":"provider-defined","maxOutput":"provider-defined","freeLimits":"$5 free credits/month on Hobby plan; no card (vercel.com/ai-gateway)","url":"https://vercel.com/ai-gateway","kind":"credits"},{"provider":"vLLM","models":["any HF model"],"context":"model-dependent","maxOutput":"model-dependent","freeLimits":"unlimited · self-hosted","url":"https://vllm.ai","kind":"unlimited"},{"provider":"VoidAI","models":["gpt-4.1","claude-sonnet-4","gemini-2.5-flash","deepseek-v3"],"context":"128K","maxOutput":"8K","freeLimits":"free tier · 250 req/day, Discord signup","url":"https://voidai.cc","kind":"tier"},{"provider":"Voyage AI","models":["voyage-3","voyage-3-lite","voyage-code-3"],"context":"32K","maxOutput":"n/a","freeLimits":"200M free tokens · no card","url":"https://www.voyageai.com","kind":"credits"},{"provider":"Witify","models":["gpt-4o-mini","gemini-2.0-flash","deepseek-v3"],"context":"128K","maxOutput":"8K","freeLimits":"free tier daily, no card","url":"https://witify.io","kind":"tier"},{"provider":"Writer","models":["palmyra-x-004","palmyra-med","palmyra-creative"],"context":"128K","maxOutput":"4K","freeLimits":"free trial credits, no card","url":"https://writer.com","kind":"credits"},{"provider":"xAI (Grok API)","models":["grok-4-fast","grok-4","grok-3-mini","grok-code-fast-1"],"context":"256K","maxOutput":"32K","freeLimits":"Free credits program: $150/month in credits for eligible accounts sharing data; no card (x.ai)","url":"https://x.ai","kind":"credits"},{"provider":"Yandex AI Studio","models":["yandexgpt","yandexgpt-lite","llama-3.3"],"context":"32K","maxOutput":"8K","freeLimits":"free trial grant · no card","url":"https://yandex.cloud/en/services/ai-studio","kind":"credits"},{"provider":"Z.AI (Zhipu GLM)","models":["glm-4.7-flash","glm-4.5-flash","glm-4.6v-flash","glm-4.5-air"],"context":"128K","maxOutput":"16K","freeLimits":"Free models: GLM-4.7-Flash / GLM-4.5-Flash at $0; rate-limited; no card (docs.z.ai)","url":"https://z.ai","kind":"credits"},{"provider":"Zhipu BigModel (GLM)","models":["glm-4.6","glm-4.5-air","glm-4-flash","glm-4v","embedding-3"],"context":"200K","maxOutput":"128K","freeLimits":"glm-4-flash free · 1M free tokens for others · no card","url":"https://open.bigmodel.cn","kind":"tier"},{"provider":"Zuki","models":["gpt-4o","claude-3.7-sonnet","gemini-2.5-pro","deepseek-r1"],"context":"128K","maxOutput":"8K","freeLimits":"free tier","url":"https://50 req/day, Discord key","kind":"https://zuki.dev"}];
+const KIND = {unlimited:['#4ade80','Unlimited'], tier:['#38bdf8','Free tier'], credits:['#fbbf24','Credits']};
+const tb = document.getElementById('tb');
+const countEl = document.getElementById('count');
+let k = 'all', q = '', minCtx = 0, sort = 'az';
+
+function ctxK(c){
+  const s = String(c).toLowerCase().replace(/,/g,'');
+  const m = s.match(/([\d.]+)\s*(m|k|million)?/);
+  if(!m) return 0;
+  const v = parseFloat(m[1]); const u = m[2]||'';
+  if(u === 'm' || u === 'million') return v*1000;
+  if(u === 'k') return v;
+  return v >= 1000 ? v/1000 : v;
+}
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function render(){
+  let rows = DATA.filter(r => {
+    if(k !== 'all' && r.kind !== k) return false;
+    if(minCtx && ctxK(r.context) < minCtx) return false;
+    if(q){
+      const hay = (r.provider + ' ' + r.models.join(' ') + ' ' + r.freeLimits + ' ' + r.context).toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  if(sort === 'az') rows.sort((a,b)=>a.provider.localeCompare(b.provider));
+  if(sort === 'za') rows.sort((a,b)=>b.provider.localeCompare(a.provider));
+  if(sort === 'ctx') rows.sort((a,b)=>ctxK(b.context)-ctxK(a.context)||a.provider.localeCompare(b.provider));
+
+  countEl.textContent = rows.length + ' of ' + DATA.length + ' providers';
+  if(!rows.length){ tb.innerHTML = '<tr><td colspan="6" class="empty">No provider matches those filters.</td></tr>'; return; }
+  tb.innerHTML = rows.map(r => {
+    const [col,lab] = KIND[r.kind] || KIND.tier;
+    const models = r.models.map(m=>'<span class="m">'+esc(m)+'</span>').join('');
+    return '<tr>'
+      + '<td><div class="pname"><i class="dot" style="background:'+col+'"></i>'+esc(r.provider)+'</div>'
+      + '<div style="margin-top:5px"><span class="tag t-'+r.kind+'">'+lab+'</span></div></td>'
+      + '<td><div class="models">'+(models||'<span class="m">—</span>')+'</div></td>'
+      + '<td class="ctx">'+esc(r.context)+'</td>'
+      + '<td class="out">'+esc(r.maxOutput)+'</td>'
+      + '<td class="lim">'+esc(r.freeLimits)+'</td>'
+      + '<td>'+(r.url?'<a class="golink" href="'+esc(r.url)+'" target="_blank" rel="noopener">Open ↗</a>':'—')+'</td>'
+      + '</tr>';
+  }).join('');
+}
+document.getElementById('q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); render(); });
+document.getElementById('seg').addEventListener('click', e => {
+  const b = e.target.closest('button'); if(!b) return;
+  [...document.querySelectorAll('#seg button')].forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); k = b.dataset.k; render();
+});
+document.getElementById('ctx').addEventListener('change', e => { minCtx = +e.target.value; render(); });
+document.getElementById('sort').addEventListener('change', e => { sort = e.target.value; render(); });
+document.querySelectorAll('thead th[data-s]').forEach(th => th.addEventListener('click', () => {
+  const m = {provider:'az', models:'az', ctx:'ctx', out:'az', lim:'az'};
+  sort = m[th.dataset.s] || 'az';
+  document.getElementById('sort').value = sort;
+  render();
+}));
+render();
+</script>
+</body></html>
